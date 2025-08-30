@@ -1,0 +1,100 @@
+:root{
+    --primario: hsl(215, 51%, 70%);
+    --secundo: hsl(178, 100%, 50%);
+}
+
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "Outfit", sans-serif;
+    font-size: 1.6rem;
+    line-height: 1.8;
+    background-color: hsl(217, 54%, 11%);
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.contenedor{
+    width: min(90%, 120rem);
+}
+
+h1{
+    font-size: 2.5rem;
+    color: #fff;
+    margin: 1rem 0;
+
+    &:hover{
+        color: var(--secundo);
+        cursor: pointer;
+    }
+}
+
+.card{
+    background-color: hsl(216, 50%, 16%);
+    width: 35rem;
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.card img{
+    border-radius: 1rem;
+}
+
+.info p{
+    color: var(--primario);
+}
+
+.puntaje{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.numero{
+    display: flex;
+    align-items: center;
+    color: var(--secundo);
+    gap: 1rem;
+}
+
+.tiempo{
+    display: flex;
+    align-items: center;
+    color: var(--primario);
+    gap: 1rem;
+}
+
+
+.perfil{
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    border-top: .1px solid rgba(211, 211, 211, 0.341);
+    margin-top: 1.5rem;
+    padding-top: 1.5rem;
+}
+
+.perfil img{
+    width: 4rem;
+    border: 1px solid #fff;
+    border-radius: 50%;
+}
+
+.perfil span{
+    color: #fff;
+}
